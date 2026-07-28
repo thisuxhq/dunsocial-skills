@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Auth + workspace section hierarchy: authenticate → select workspace → verify (no flat mixed block)
+- Rewrite skill Markdown so skills.sh no longer promotes bash `#` comments into giant headings
 
 ## [1.0.0] — 2026-07-28
 
