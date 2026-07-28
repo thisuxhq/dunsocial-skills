@@ -17,7 +17,7 @@ npx dunsocial …
 
 Prefer `--json` on every command so output is machine-parseable.
 
-Remote hosts (ChatGPT web, Claude web) should keep using DunSocial **MCP**. This CLI is for local agents, terminals, and CI.
+Remote hosts (ChatGPT web, Claude web) keep using DunSocial **MCP**. This CLI is for local agents, terminals, and CI.
 
 Env vars override `~/.config/dunsocial/config.json`.
 
