@@ -2,7 +2,7 @@
 
 Agent skill for the **[DunSocial CLI](https://www.npmjs.com/package/dunsocial)** (`dun`) — schedule and publish social posts from coding agents (Claude Code, Codex, Cursor, Pi, OpenCode, and more).
 
-**Product:** [dunsocial.com](https://dunsocial.com) · **App:** [app.dunsocial.com](https://app.dunsocial.com)
+**Product:** [dunsocial.com](https://dunsocial.com) · **CLI:** [dunsocial.com/cli](https://dunsocial.com/cli) · **App:** [app.dunsocial.com](https://app.dunsocial.com)
 
 ## Install
 
@@ -43,6 +43,7 @@ CI / headless: set `DUN_TOKEN` + `DUN_WORKSPACE_ID` (Settings → CLI in the app
 
 ## Links
 
+- CLI landing: [dunsocial.com/cli](https://dunsocial.com/cli)
 - [skills.sh](https://skills.sh/thisuxhq/dunsocial-skills)
 - npm: [`dunsocial`](https://www.npmjs.com/package/dunsocial)
 - Web app: [app.dunsocial.com](https://app.dunsocial.com)
