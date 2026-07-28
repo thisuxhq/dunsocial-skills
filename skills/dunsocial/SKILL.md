@@ -19,28 +19,51 @@ Remote hosts (ChatGPT web, Claude web) should keep using DunSocial **MCP**. This
 
 ## Auth + workspace
 
+Set up in this order. Pick **one** auth path, then select a workspace, then verify.
+
+Env vars override `~/.config/dunsocial/config.json`.
+
+### 1. Authenticate (pick one)
+
+**Interactive** — local machine / browser approve at `app.dunsocial.com/cli/authorize`:
+
 ```bash
-# Interactive (browser approve at app.dunsocial.com/cli/authorize)
 dun auth login
-
-# CI / headless — PAT from app Settings → CLI (dun_pat_…)
-export DUN_TOKEN="dun_pat_…"
-export DUN_WORKSPACE_ID="…"
-# optional:
-export DUN_API_URL=https://api.dunsocial.com
-
-dun auth status --json
-dun workspace list --json
-dun workspace use <id-or-slug> --json
 ```
 
-Env overrides config file `~/.config/dunsocial/config.json`.
+**CI / headless** — PAT from app **Settings → CLI** (`dun_pat_…`):
+
+```bash
+export DUN_TOKEN="dun_pat_…"
+# optional API override:
+export DUN_API_URL=https://api.dunsocial.com
+```
 
 PAT notes:
 
 - Workspace-bound; missing scope → exit `3` / forbidden
 - Cannot manage other tokens, billing, or team
 - Prefer PAT over full browser session tokens in CI
+
+### 2. Select workspace
+
+After auth (or together with the PAT in CI):
+
+```bash
+# interactive — list then pin current workspace
+dun workspace list --json
+dun workspace use <id-or-slug> --json
+
+# CI / headless — set once (required with PAT)
+export DUN_WORKSPACE_ID="…"
+```
+
+### 3. Verify
+
+```bash
+dun auth status --json
+dun workspace current --json
+```
 
 ## Discovery order (always)
 

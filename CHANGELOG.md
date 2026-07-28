@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Auth + workspace section hierarchy: authenticate → select workspace → verify (no flat mixed block)
+
 ## [1.0.0] — 2026-07-28
 
 ### Added
