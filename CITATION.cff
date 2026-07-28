@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use DunSocial Skills, please cite it as below."
+type: software
+title: "DunSocial Skills"
+abstract: "Agent skill for the DunSocial CLI (dun) — schedule and publish social posts from coding agents."
+authors:
+  - name: "THISUX Private Limited"
+    website: "https://github.com/thisuxhq"
+license: MIT
+repository-code: "https://github.com/thisuxhq/dunsocial-skills"
+url: "https://github.com/thisuxhq/dunsocial-skills"
+date-released: "2026-07-28"
+version: "1.0.0"
+keywords:
+  - dunsocial
+  - agent-skills
+  - skills-sh
+  - cli
+  - ai-agents

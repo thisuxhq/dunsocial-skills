@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a skill improvement or new public CLI recipe
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request type
+      options:
+        - Improve existing dunsocial skill
+        - New skill in this repo
+        - Install / discovery improvement
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What is hard for agents or users today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Desired skill text, command recipes, or structure.
+    validations:
+      required: true
+  - type: textarea
+    id: extras
+    attributes:
+      label: Additional context
+      description: Agents involved, CLI version, or example prompts.

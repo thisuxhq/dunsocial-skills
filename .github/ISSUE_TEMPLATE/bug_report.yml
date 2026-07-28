@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a problem with a skill, install path, or docs
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue. For security concerns, email **hello@thisux.com** instead (see [SECURITY.md](../../SECURITY.md)).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Skill content (SKILL.md)
+        - skills.sh / npx skills install
+        - dun skill install
+        - README / docs
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Clear description of the problem.
+      placeholder: e.g. skill tells agents to use a flag that dun no longer accepts…
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Install command, agent, and any CLI output that helps.
+      placeholder: |
+        npx skills add thisuxhq/dunsocial-skills@dunsocial
+        Agent: Cursor
+        dun posts schedule --help
+  - type: input
+    id: env
+    attributes:
+      label: Environment (optional)
+      placeholder: "macOS 15, Node 22, dunsocial CLI x.y.z"

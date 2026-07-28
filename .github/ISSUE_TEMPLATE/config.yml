@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security report
+    url: https://github.com/thisuxhq/dunsocial-skills/blob/main/SECURITY.md
+    about: Report vulnerabilities privately (do not file a public issue).
+  - name: DunSocial CLI landing
+    url: https://dunsocial.com/cli
+    about: Product page and high-level CLI overview.
