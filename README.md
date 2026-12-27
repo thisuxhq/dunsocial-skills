@@ -78,7 +78,7 @@ export DUN_WORKSPACE_ID=…
 ## What you need
 
 - Node.js 20 or newer
-- A DunSocial workspace with a plan or a trial: $24 a month or $230 a year per workspace, unlimited team members, 14-day free trial ([pricing](https://www.dunsocial.com/pricing))
+- A DunSocial workspace with a plan or a trial: $24 a month or $230 a year per workspace, unlimited team members, 7-day free trial ([pricing](https://www.dunsocial.com/pricing))
 - At least one connected social account
 
 ## ChatGPT, Claude, and other chat apps
