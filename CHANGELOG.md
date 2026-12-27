@@ -7,8 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] — 2026-12-27
+
+Matches `dunsocial` 0.18.0 on npm.
+
+### Added
+
+- TikTok, Discord, Slack, and Facebook Pages
+- `dun instagram` and `dun tiktok` commands
+- Reddit rules and flair lookup, Pinterest boards, Discord and Slack channels
+- `posts validate`, `posts update`, `posts publish --wait`, and post list filters
+- Analytics, alt text editing, and workspace voice
+- Exit code `8` (payment required) and what to do for each exit code
+- README: example prompts, supported agents, requirements, pricing, and the MCP URL for chat apps
+
 ### Changed
 
+- Access tokens are now created under **AI & tools → Terminal** (was **Settings → CLI**)
+- Agents confirm the workspace, accounts, text, and time before posting
 - Auth + workspace section hierarchy: authenticate → select workspace → verify (no flat mixed block)
 - Rewrite skill Markdown so skills.sh no longer promotes bash `#` comments into giant headings
 
