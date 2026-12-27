@@ -1,11 +1,11 @@
 ---
 name: dunsocial
-description: Schedule, publish, and manage DunSocial posts, drafts, media, analytics, memory, and AI voice from the shell via the dun CLI (npm package dunsocial). Use when the user wants to post or schedule to X/LinkedIn/Bluesky/Threads/Reddit/Pinterest/Instagram/YouTube Shorts/TikTok/Discord/Slack/Facebook Pages through DunSocial, manage drafts or media uploads, check how posts performed, search workspace memory, or wire social publishing into CI/agent workflows.
+description: Schedule, publish, and manage DunSocial posts, drafts, media, analytics, memory, and AI voice from the shell via the dun CLI (npm package dunsocial). Use when the user wants to post or schedule to X/LinkedIn/Bluesky/Threads/Reddit/Pinterest/Instagram/YouTube Shorts/TikTok/Discord/Slack/Facebook Pages through DunSocial, manage drafts or media uploads, check how posts performed, search workspace memory, start a DunSocial plan, or wire social publishing into CI/agent workflows.
 ---
 
 # DunSocial CLI
 
-Use the `dun` binary from the npm package `dunsocial` (Node.js 20+). This skill matches version `0.18.0`.
+Use the `dun` binary from the npm package `dunsocial` (Node.js 20+). This skill matches version `0.19.0`.
 
 ```bash
 npm install -g dunsocial
@@ -50,7 +50,7 @@ export DUN_WORKSPACE_ID="…"
 Token rules:
 
 - Bound to one workspace. A missing scope or the wrong workspace gives exit `3`.
-- Cannot manage other tokens, billing, or team.
+- Cannot manage other tokens, team, or an existing plan. It can start a plan with the `workspace:write` scope.
 - Env vars override `~/.config/dunsocial/config.json`.
 
 ### Discovery order
@@ -66,8 +66,29 @@ Skip `workspace use` when `DUN_WORKSPACE_ID` is set. To run one command in anoth
 
 Read from the results:
 
-- `workspace list`: if `hasAccess` is `false`, the workspace has no active plan. Give the user its `billingUrl` and stop. Posts, drafts, media, and memory return exit `8` until they subscribe, so do not retry.
+- `workspace list`: if `hasAccess` is `false`, the workspace has no active plan. Offer to start one (see below). Posts, drafts, media, and memory return exit `8` until it is on, so do not retry.
 - `accounts list`: use `id`, not the handle. If an account needs reconnecting, ask the user to do it in the app under **Accounts**.
+
+## Start a plan
+
+Only when the workspace has no plan, or the user asks for one:
+
+1. Ask the user: monthly or yearly? Do not choose for them.
+2. Get the checkout link. This never charges anyone:
+
+```bash
+dun subscribe --yearly --json
+```
+
+3. Show them `message` (the price and free trial) and `checkoutUrl`. They pay on that page.
+4. Pay for them only if they ask you to and say yes to that exact price.
+5. Wait until the plan is on. The link is on stderr while it waits:
+
+```bash
+dun subscribe --yearly --wait --json
+```
+
+Use `--monthly` for monthly billing. `status: "active"` means there is already a plan. Exit `8` with "payment failed" means the card needs fixing at `billingUrl`. Only owners and admins can start a plan.
 
 ## Validate, then schedule or publish
 
@@ -301,7 +322,7 @@ dun personalization set --file ./voice.md --json
 | 5 | Not found | List again and use a real id |
 | 6 | Rate limited | Wait, then retry |
 | 7 | Network | Retry |
-| 8 | Payment required | Give the user `billingUrl`. Do not retry |
+| 8 | Payment required | Offer to start a plan, or give the user `billingUrl`. Do not retry |
 
 Success and failure use the same envelope:
 

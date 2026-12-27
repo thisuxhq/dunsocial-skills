@@ -48,9 +48,9 @@ Supported: `claude`, `codex`, `cursor`, `pi`, `opencode`, `agents`, `copilot`, `
 
 | Name | What it teaches |
 |------|-----------------|
-| [`dunsocial`](./skills/dunsocial/SKILL.md) | Sign-in, workspaces, accounts, validate, schedule, publish, threads, media, rules for each network, analytics, drafts, memory, voice, exit codes |
+| [`dunsocial`](./skills/dunsocial/SKILL.md) | Sign-in, workspaces, starting a plan, accounts, validate, schedule, publish, threads, media, rules for each network, analytics, drafts, memory, voice, exit codes |
 
-Written for `dunsocial` 0.18.0.
+Written for `dunsocial` 0.19.0.
 
 ## Quick start
 

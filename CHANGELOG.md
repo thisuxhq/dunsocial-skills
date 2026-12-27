@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] — 2026-12-27
+
+Matches `dunsocial` 0.19.0 on npm.
+
+### Added
+
+- Start a plan with `dun subscribe`: ask monthly or yearly, share the checkout link, never pay without a clear yes
+
 ## [1.1.0] — 2026-12-27
 
 Matches `dunsocial` 0.18.0 on npm.
