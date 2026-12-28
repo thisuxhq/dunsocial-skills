@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Platform rules list every supported network the same way
+
 ## [1.2.0] — 2026-12-27
 
 Matches `dunsocial` 0.19.0 on npm.
