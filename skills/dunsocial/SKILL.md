@@ -150,8 +150,6 @@ Upload limits: images 8 MB (JPEG, PNG, GIF, WebP), video 16 GB (MP4, MOV, WebM).
 | TikTok | `dun tiktok`, one video |
 | Reddit, Pinterest, Discord, Slack | `--meta` JSON, see below |
 
-Instagram, Threads, LinkedIn Pages, TikTok, and Facebook Pages are in beta. The user asks for access in the app before connecting them.
-
 ### Instagram
 
 `--format` is required: `feed_image`, `carousel`, `reel`, or `story`.
