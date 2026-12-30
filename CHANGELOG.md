@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Platform rules list every supported network the same way
+- TikTok videos can be public; the private-only note is gone
 
 ## [1.2.0] — 2026-12-27
 
