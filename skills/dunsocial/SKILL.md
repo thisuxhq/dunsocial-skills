@@ -168,7 +168,7 @@ Optional: `--alt`, `--collaborators a,b`, `--cover <assetId>`, `--thumb-offset <
 dun tiktok publish --account acc_tt --media <videoAssetId> --privacy private --title "Behind the scenes" --wait --json
 ```
 
-Optional: `--no-comments`, `--no-duet`, `--no-stitch`, `--cover-ms <n>`. If the video promotes the user's own brand add `--your-brand`; for a paid partnership add `--branded-content`, which cannot be private. While TikTok reviews the DunSocial app, posts may be limited to private.
+Optional: `--no-comments`, `--no-duet`, `--no-stitch`, `--cover-ms <n>`. If the video promotes the user's own brand add `--your-brand`; for a paid partnership add `--branded-content`, which cannot be private. TikTok offers only what the account allows, so a private TikTok account cannot post to everyone.
 
 ### Reddit
 
